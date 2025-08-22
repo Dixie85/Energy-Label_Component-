@@ -1,0 +1,23 @@
+/* OBS! */
+/* Uncomment the code when running locally/development */
+/* :root{
+  background-color: rgba(0, 0, 0, 0.777);
+  width: 100dvw;
+}
+
+body {
+  margin: 0;
+} */
+
+/* Reset margins on the parent and all children. */
+/* #cdo-de-tv1 * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+
+#cdo-de-tv1{
+  width: 100%;
+  min-height: 50dvh;
+}

@@ -1,0 +1,105 @@
+/* ProductCard styles START */
+.cdo-de-tv1-product-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 420px;
+  min-height: 557px;
+  padding: 1rem !important;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 0 2px 0.1px;
+}
+
+.cdo-de-tv1-product-card-image-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.cdo-de-tv1-product-card-image-wrapper img {
+  width: 100%;
+}
+
+.cdo-de-tv1-product-card-text-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.cdo-de-tv1-product-card-button-wrapper {
+  display: flex;
+  width: 100%;
+  margin-top: auto !important;
+  justify-content: space-around;
+}
+
+.cdo-de-tv1-product-card-button-wrapper button, a{
+  width: 100%;
+  max-width: 40%;
+  padding: 0.5rem 1rem !important;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+/* Two buttons share style */
+.cdo-de-tv1-product-card__info-button,
+.cdo-de-tv1-product-card__back-button {
+  background-color: #dedddd;
+  border: 2px solid #dedddd;
+}
+
+.cdo-de-tv1-product-card__info-button:hover {
+  color: #07bc0c;
+  background-color: white;
+  border: 2px solid #07bc0c;
+}
+
+.cdo-de-tv1-product-card__back-button:hover {
+  color: #bb86fc;
+  background-color: white;
+  border: 2px solid #bb86fc;
+}
+
+.cdo-de-tv1-product-card__buynow-anchor {
+  color: white;
+  background-color: #2189ff;
+  border: 2px solid #2189ff;
+  text-decoration: inherit;
+  text-align: center;
+}
+
+.cdo-de-tv1-product-card__buynow-anchor:hover {
+  color: #2189ff;
+  background-color: white;
+  border: 2px solid #2189ff;
+}
+/* ProductCard styles END */
+
+/* ProductInfoCard styles START */
+.cdo-de-tv1-product-card-infotext-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  flex: 1 1 0%;
+  width: 100%;
+  height: 100%;
+  padding: 1rem !important;
+  text-align: center;
+  gap: 1rem;
+}
+
+.cdo-de-tv1-product-card-infotext-wrapper p {
+  margin-top: 0.5rem !important;
+}
+
+.cdo-de-tv1-product-card-infotext-wrapper a {
+  display: block;
+}
+/* ProductInfoCard styles END */
