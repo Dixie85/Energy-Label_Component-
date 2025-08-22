@@ -77,7 +77,7 @@ Outputs static files to `/dist`:
 
 
 
-# 🧩 Integration in AEM (or other CMS)
+## 🧩 Integration in AEM (or other CMS)
 
 1. Upload the built files `product-cards.js`, `product-cards.css` **all** `*-*.js` to AEM DAM or a CDN.
 
@@ -101,7 +101,7 @@ The component automatically reads the `data-skus` attribute and fetches the corr
 
 👉 **No code editing required** — a Web Publisher can update SKUs directly in the CMS editor.
 
-🛠️ Tech stack & decisions
+## 🛠️ Tech stack & decisions
 - **React** → modular, reusable components.
 
 - **Vite** → fast dev environment, simple build output.
