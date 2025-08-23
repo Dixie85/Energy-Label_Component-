@@ -70,14 +70,14 @@ npm run build
 Outputs static files to `/dist`:
 - `product-cards.js` (bundle) (ESM)
 - `product-cards.css` (scoped styles)
-- dist/product-cards.umd.cjs (UMD)
+- `product-cards.umd.cjs` (UMD)
 - Additional `*-*.js` files (lazy-loaded chunks)
 
       Why multiple files? We use React.lazy(); Vite code-splits those components. When you load product-cards.js, the browser automatically fetches those chunks. No extra work required—just upload all files to the same folder.
 
 
 
-## 🧩 Integration in AEM (or other CMS)
+## 🧩 Integration in AEM
 
 1. Upload the built files `product-cards.js`, `product-cards.css` **all** `*-*.js` to AEM DAM or a CDN.
 
@@ -111,9 +111,6 @@ The component automatically reads the `data-skus` attribute and fetches the corr
 - `Promise.allSettled` → resilient API calls (won’t break if one endpoint fails).
 
 - **Accessibility first** → semantic HTML, ARIA labels.
-
-- **Performance** → lazy load details view, scoped CSS, optional external React peer dependency.
-
 
 ## ✅ Future improvements
 - Add skeleton loaders instead of plain “Laddar…” text.
